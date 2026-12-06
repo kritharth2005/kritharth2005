@@ -33,7 +33,8 @@ I work on software close to the hardware: how drivers behave when devices misbeh
 |---|---|---|
 | **Hostile Device** *(in progress)* | Fault injection at the PCIe boundary: event-triggered faults (withheld interrupts, all-1's reads after surprise removal, bogus completions) in QEMU device models, run against upstream drivers carrying real traffic. Every finding replays deterministically | C, QEMU, Linux kernel |
 | **Rewind** | Local-first snapshot system — content-defined chunking, Zstandard reverse deltas, SQLite manifests. Two research papers on it | Go, SQLite |
-| **Styx** | VPN built from scratch — control plane and packet engine split across a Unix domain socket, ChaCha20-Poly1305 | Rust, Java |
+| **Styx Zero** | VPN rebuilt from scratch as a single C++ process: TUN → packet engine → UDP, a datapath built for low latency. Noise_IK handshake, ChaCha20-Poly1305 | C++, Linux |
+
 ### 🌱 Open Source
 
 - **Apache Pulsar** — Redis sink connector: [ACL support + TLS hardening (#126)](https://github.com/apache/pulsar-connectors/pull/126), [TLS peer verification and truststore support (#135)](https://github.com/apache/pulsar-connectors/pull/135)
